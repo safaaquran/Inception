@@ -8,6 +8,7 @@ DATA_DIR = /home/sal-qur/data
 all:
 	mkdir -p $(DATA_DIR)/mariadb
 	mkdir -p $(DATA_DIR)/wordpress
+	
 	docker compose -f srcs/docker-compose.yml up -d --build
 
 build:
