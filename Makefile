@@ -36,5 +36,5 @@ clean: down
 
 re: down up
 
-.PHONY: all build up down start stop restart logs ps clean re
+.PHONY: all build up down start stop restart ps clean re
 

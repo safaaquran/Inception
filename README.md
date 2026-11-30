@@ -14,7 +14,7 @@ The infrastructure includes:
 - **WordPress:** Provides the website and runs with PHP-FPM.
 - **MariaDB:** Stores the WordPress database.
 
-The services communicate through a dedicated Docker network. Persistent data is stored in Docker named volumes so that it remains available even when containers are stopped or recreated.
+The services communicate through a dedicated Docker network. Persistent data is stored in Docker named volumes so that it remains available even when containers are removed or recreated.
 
 ## Project Description
 

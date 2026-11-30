@@ -124,7 +124,7 @@ docker compose -f srcs/docker-compose.yml logs -f nginx
 Open a shell inside a running container:
 
 ```bash
-docker compose -f srcs/docker-compose.yml exec mariadb bash
+docker compose -f srcs/docker-compose.yml exec mariadb bash mariadb -u root -p
 docker compose -f srcs/docker-compose.yml exec wordpress bash
 docker compose -f srcs/docker-compose.yml exec nginx bash
 ```

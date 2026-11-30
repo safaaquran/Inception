@@ -1,6 +1,6 @@
 services:
   mariadb:
-    restart: "on-failure:5"
+    restart: "always"
     build: ./requirements/mariadb
     image: mariadb
     container_name: mariadb
@@ -15,7 +15,7 @@ services:
       - db_root_password
       - db_admin_password
   wordpress:
-    restart: "on-failure:5"
+    restart: "always"
     build: ./requirements/wordpress
     image: wordpress
     container_name: wordpress
@@ -29,7 +29,7 @@ services:
       - db_password
       - wp_admin_password
   nginx:
-    restart: "on-failure:5"
+    restart: "always"
     build: ./requirements/nginx
     image: nginx
     container_name: nginx
