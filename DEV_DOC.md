@@ -129,6 +129,12 @@ docker compose -f srcs/docker-compose.yml exec wordpress bash
 docker compose -f srcs/docker-compose.yml exec nginx bash
 ```
 
+Seeing the wordpress configuration 
+
+```bash
+docker compose exec wordpress grep -E '^[[:space:]]*pm[.]|^[[:space:]]*listen[[:space:]]*=' /etc/php/8.2/fpm/pool.d/www.conf
+```
+
 Stop the containers:
 
 ```bash
